@@ -42,3 +42,5 @@ body.hc #nodes{ display:none } body.hc .card{ backdrop-filter:none }
 @media(prefers-reduced-motion:reduce){ .topbar::after,.brand-seal{ animation:none } }
 @media(max-width:560px){ .card::before,.card::after{ width:12px; height:12px } .logout{ width:30px; height:30px } }
 @media print{ #nodes{ display:none!important } }
+
+.hint.bad{ color:#ff8a8a } .hint.ok{ color:#7ee2a8 } .hint.info{ color:var(--cy2) }
