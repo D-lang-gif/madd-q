@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#04070f">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="MADD-Q · acceso privado. RMV · Séptimo Ángel.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="MADD-Q">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src 'self' https://madd-q-acceso.rmv-201258.workers.dev; manifest-src 'self'; worker-src 'self'; base-uri 'self'; form-action 'none'">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" href="assets/icons/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/icons/icon-192.png">
+  <link rel="stylesheet" href="css/app.css">
+  <link rel="stylesheet" href="css/futuro.css">
+  <link rel="stylesheet" href="css/login.css">
+  <title>MADD-Q · Acceso | RMV · Séptimo Ángel</title>
+</head>
+<body class="login-body">
+  <canvas id="nodes" aria-hidden="true"></canvas>
+  <main class="gate">
+    <section class="card gate-card" aria-labelledby="gt">
+      <img class="gate-seal" src="assets/img/sello_septimo_angel.png" alt="Sello Séptimo Ángel" width="150" height="150">
+      <div class="gate-name" id="gt">MADD<span>·</span>Q</div>
+      <div class="gate-sub">RMV · SÉPTIMO ÁNGEL</div>
+      <p class="gate-tag">Motor Algorítmico de Diagnóstico y Dictamen</p>
+
+      <div class="gate-tabs" role="tablist">
+        <button type="button" role="tab" id="tab-in" class="on" aria-selected="true">Entrar</button>
+        <button type="button" role="tab" id="tab-reg" aria-selected="false">Registrarse</button>
+      </div>
+
+      <form id="f-in" autocomplete="on" novalidate>
+        <label class="field"><span>Usuario <em>(déjelo vacío si tiene la clave general)</em></span>
+          <input id="in-user" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="24"></label>
+        <label class="field"><span>Contraseña</span>
+          <div class="pw"><input id="in-pass" name="password" type="password" autocomplete="current-password" required maxlength="128"><button type="button" class="eye" data-eye="in-pass" aria-label="Mostrar contraseña">👁</button></div></label>
+        <button class="btn gold block" id="btn-in" type="submit">Entrar</button>
+      </form>
+
+      <form id="f-reg" autocomplete="off" novalidate hidden>
+        <label class="field"><span>Nombre completo</span><input id="rg-nombre" maxlength="60" autocomplete="name"></label>
+        <div class="grid-in">
+          <label class="field"><span>Usuario <em>(3–24: letras, números . _ -)</em></span><input id="rg-user" maxlength="24" autocapitalize="none" spellcheck="false" autocomplete="off"></label>
+          <label class="field"><span>Teléfono <em>(opcional)</em></span><input id="rg-tel" inputmode="tel" maxlength="20" autocomplete="tel"></label>
+        </div>
+        <label class="field"><span>Contraseña <em>(mínimo 8 caracteres)</em></span>
+          <div class="pw"><input id="rg-pass" type="password" autocomplete="new-password" maxlength="72"><button type="button" class="eye" data-eye="rg-pass" aria-label="Mostrar contraseña">👁</button></div></label>
+        <label class="field"><span>Repetir contraseña</span><input id="rg-pass2" type="password" autocomplete="new-password" maxlength="72"></label>
+        <input id="rg-web" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="btn gold block" id="btn-reg" type="submit">Enviar solicitud de registro</button>
+        <p class="hint">Su solicitud llega al administrador. Cuando la apruebe podrá entrar con su usuario y contraseña.</p>
+      </form>
+
+      <div id="msg" class="msg" role="status" aria-live="polite"></div>
+      <p class="gate-foot">Acceso privado · funciona sin internet después de la primera entrada</p>
+    </section>
+  </main>
+  <script src="js/nodes.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>
