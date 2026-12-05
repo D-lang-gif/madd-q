@@ -1,0 +1,44 @@
+/* MADD-Q v8 · capa futurista: constelación de nodos, paneles de cristal, brillos cian/oro */
+:root{ --cy:#4cc9f0; --cy2:#9be7ff; --glass:rgba(12,19,36,.66); --glass2:rgba(17,27,50,.62); }
+body{ background:radial-gradient(1100px 650px at 82% -8%,rgba(76,201,240,.12),transparent 60%),radial-gradient(900px 600px at -8% 14%,rgba(217,173,75,.10),transparent 60%),radial-gradient(800px 500px at 50% 120%,rgba(90,140,255,.10),transparent 60%),#04070f; }
+#nodes{ position:fixed; inset:0; width:100vw; height:100vh; z-index:0; pointer-events:none; }
+.topbar,main,.bottomnav{ position:relative; z-index:2 } .topbar{ position:sticky } .bottomnav{ position:fixed }
+.topbar{ background:rgba(5,9,18,.72); border-bottom:1px solid rgba(76,201,240,.22) }
+.topbar::after{ background:linear-gradient(90deg,transparent,var(--cy),var(--gold2),var(--cy),transparent); opacity:.7; animation:slide 7s linear infinite; background-size:200% 100% }
+@keyframes slide{ from{background-position:0 0} to{background-position:200% 0} }
+.brand-seal{ box-shadow:0 0 0 1px rgba(243,210,122,.45),0 0 26px rgba(217,173,75,.35),0 0 46px rgba(76,201,240,.18); animation:halo 4.5s ease-in-out infinite }
+@keyframes halo{ 0%,100%{box-shadow:0 0 0 1px rgba(243,210,122,.45),0 0 22px rgba(217,173,75,.28),0 0 40px rgba(76,201,240,.12)} 50%{box-shadow:0 0 0 1px rgba(243,210,122,.7),0 0 34px rgba(217,173,75,.5),0 0 60px rgba(76,201,240,.3)} }
+.eyebrow{ color:var(--cy); text-shadow:0 0 14px rgba(76,201,240,.45) }
+h1{ text-shadow:0 0 26px rgba(76,201,240,.18) }
+.card{ background:linear-gradient(180deg,var(--glass2),var(--glass)); backdrop-filter:blur(12px) saturate(1.2); -webkit-backdrop-filter:blur(12px) saturate(1.2);
+  border:1px solid rgba(76,201,240,.20); box-shadow:0 14px 40px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.05),inset 0 0 40px rgba(76,201,240,.025); position:relative }
+.card::before,.card::after{ content:""; position:absolute; width:16px; height:16px; pointer-events:none; border:1.5px solid var(--cy); opacity:.75; filter:drop-shadow(0 0 4px rgba(76,201,240,.7)) }
+.card::before{ top:-1px; left:-1px; border-right:0; border-bottom:0; border-top-left-radius:var(--r) }
+.card::after{ bottom:-1px; right:-1px; border-left:0; border-top:0; border-bottom-right-radius:var(--r) }
+.kpi{ background:var(--glass); border-color:rgba(76,201,240,.25); backdrop-filter:blur(8px) }
+.kpi span{ color:var(--cy2); text-shadow:0 0 12px rgba(76,201,240,.6) }
+.num{ box-shadow:0 0 14px rgba(243,210,122,.5) }
+input,select,textarea{ background:rgba(6,11,22,.78); border-color:rgba(76,201,240,.22) }
+input:focus,select:focus,textarea:focus{ border-color:var(--cy); box-shadow:0 0 0 3px rgba(76,201,240,.2),0 0 18px rgba(76,201,240,.18) }
+.btn.gold{ box-shadow:0 6px 22px rgba(217,173,75,.3),0 0 22px rgba(243,210,122,.18) }
+.btn.ghost:hover{ border-color:var(--cy); box-shadow:0 0 14px rgba(76,201,240,.25) }
+.tabs a.on{ color:var(--cy2); background:linear-gradient(180deg,rgba(76,201,240,.16),rgba(76,201,240,.03)); border-color:rgba(76,201,240,.45); box-shadow:0 0 18px rgba(76,201,240,.18) }
+.bottomnav{ background:rgba(5,9,18,.88); border-top-color:rgba(76,201,240,.25) }
+.bottomnav a.on{ color:var(--cy2) } .bottomnav a.on .ti{ text-shadow:0 0 14px rgba(76,201,240,.9) }
+.seg button,.chip,.test,.hyp,.item,.res,.empty{ background:rgba(6,11,22,.62); border-color:rgba(76,201,240,.18) }
+.seg button.on{ color:var(--cy2); border-color:var(--cy); background:linear-gradient(180deg,rgba(76,201,240,.18),rgba(76,201,240,.04)); box-shadow:0 0 16px rgba(76,201,240,.2) }
+.chip.on{ background:rgba(217,173,75,.18) }
+.hyp.top{ border-color:rgba(243,210,122,.7); box-shadow:0 0 0 1px rgba(243,210,122,.25),0 0 30px rgba(217,173,75,.16) }
+.bar{ background:rgba(76,201,240,.12) } .bar i{ box-shadow:0 0 10px rgba(243,210,122,.7) }
+.next{ border-color:rgba(76,201,240,.5); box-shadow:0 0 22px rgba(76,201,240,.12) }
+.next b{ color:var(--cy2) }
+.net i{ box-shadow:0 0 10px var(--ok) }
+.logout{ background:transparent; border:1px solid rgba(76,201,240,.3); color:var(--cy2); border-radius:10px; width:34px; height:34px; font-size:1rem; cursor:pointer }
+.logout:hover{ border-color:var(--gold); color:var(--gold2) }
+.paper-wrap{ background:rgba(10,16,32,.7) }
+dialog{ background:rgba(12,19,36,.94); border-color:rgba(76,201,240,.3); backdrop-filter:blur(14px) }
+.tag.info{ background:rgba(76,201,240,.15); color:var(--cy2) }
+body.hc #nodes{ display:none } body.hc .card{ backdrop-filter:none }
+@media(prefers-reduced-motion:reduce){ .topbar::after,.brand-seal{ animation:none } }
+@media(max-width:560px){ .card::before,.card::after{ width:12px; height:12px } .logout{ width:30px; height:30px } }
+@media print{ #nodes{ display:none!important } }

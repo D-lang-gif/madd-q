@@ -1,0 +1,21 @@
+.login-body{ padding-bottom:0; min-height:100vh; min-height:100dvh }
+.gate{ min-height:100vh; min-height:100dvh; display:grid; place-items:center; padding:1.2rem; position:relative; z-index:2 }
+.gate-card{ width:min(440px,100%); text-align:center; padding:1.6rem 1.4rem 1.2rem }
+.gate-seal{ width:132px; height:132px; border-radius:50%; margin:-.2rem auto .6rem; display:block; animation:halo 4.5s ease-in-out infinite }
+.gate-name{ font-family:var(--serif); font-weight:700; font-size:2.1rem; letter-spacing:.18em; line-height:1; background:linear-gradient(180deg,var(--gold2),var(--gold) 55%,var(--gold3)); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 0 18px rgba(217,173,75,.35)) }
+.gate-name span{ -webkit-text-fill-color:var(--cy2); color:var(--cy2); margin:0 .06em }
+.gate-sub{ font-family:var(--serif); font-size:.72rem; letter-spacing:.38em; color:var(--mut); margin:.5rem 0 .2rem }
+.gate-tag{ color:var(--dim); font-size:.78rem; margin:.1rem 0 1.1rem }
+.gate-tabs{ display:grid; grid-template-columns:1fr 1fr; gap:.3rem; margin-bottom:1rem; padding:.25rem; border:1px solid rgba(76,201,240,.22); border-radius:12px; background:rgba(6,11,22,.6) }
+.gate-tabs button{ background:none; border:0; color:var(--mut); font:700 .86rem var(--sans); padding:.55rem; border-radius:9px; cursor:pointer }
+.gate-tabs button.on{ color:var(--cy2); background:linear-gradient(180deg,rgba(76,201,240,.2),rgba(76,201,240,.05)); box-shadow:0 0 16px rgba(76,201,240,.18) }
+form{ text-align:left }
+.field em{ font-style:normal; color:var(--dim); font-weight:400 }
+.pw{ position:relative } .pw input{ padding-right:2.6rem }
+.eye{ position:absolute; right:.3rem; top:50%; transform:translateY(-50%); background:none; border:0; color:var(--mut); cursor:pointer; font-size:1rem; padding:.4rem }
+.btn.block{ width:100%; margin-top:.3rem; padding:.8rem }
+.hp{ position:absolute!important; left:-9999px!important; width:1px; height:1px; opacity:0 }
+.msg{ min-height:1.2rem; margin-top:.8rem; font-size:.84rem; text-align:center }
+.msg.bad{ color:#ff9b9b } .msg.ok{ color:var(--ok) } .msg.info{ color:var(--cy2) }
+.gate-foot{ margin:.9rem 0 0; font-size:.68rem; color:var(--dim); letter-spacing:.04em }
+@media(max-width:420px){ .gate-card{ padding:1.2rem 1rem 1rem } .gate-seal{ width:104px; height:104px } .gate-name{ font-size:1.8rem } }
