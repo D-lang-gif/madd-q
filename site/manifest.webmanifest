@@ -1,7 +1,7 @@
 {
   "name": "MADD-Q · Diagnóstico y Dictamen",
   "short_name": "MADD-Q",
-  "description": "MADD-Q · acceso privado. RMV · Séptimo Ángel.",
+  "description": "Motor Algorítmico de Diagnóstico y Dictamen para taller eléctrico-mecánico. RMV · Séptimo Ángel.",
   "lang": "es-MX",
   "start_url": "./",
   "scope": "./",
